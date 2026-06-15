@@ -61,6 +61,7 @@
        .camp{
          display:block;
          width: 100%;
-         
-         
-       }
+      }
+      .copyright{
+         text-align: right;
+      }
